@@ -1,6 +1,6 @@
 Welcome to the Java-Ice wiki!
 
-_******## ****A repository for simple pull and run samples of java programs.******_
+###  A repository for simple pull and run samples of java programs.
 
 1. Char Encoding
 2. design patterns 
